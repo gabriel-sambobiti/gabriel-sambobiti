@@ -9,5 +9,5 @@ Good Morning| Bonjour|
 - 💬 Ask me about Anything
 - 📫 How to reach me: https://x.com/g_sambobiti?s=11
 - 😄 Pronouns: He/Him
-- ⚡ Fun fact: I know French.
+- ⚡ Fun fact: I only seduce using French
 -->
